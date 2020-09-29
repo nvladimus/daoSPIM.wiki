@@ -4,7 +4,7 @@ The design allows simultaneous imaging from two directions (views) using a singl
 
 ![Fig.1: Optical layout](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/optical_train.svg). 
 
-Due to the left-right symmetry of the optical train, both images from left and right objectives are projected on the camera sensor simultaneously.
+Due to the left-right symmetry of the optical train, images from both left and right objective are projected on the camera sensor *simultaneously* without any mechanical switching.
 
 ## Overlapping pupil space
 The optical design puts the pupil planes of the two objectives in the same space, where an adaptive optics element (deformable mirror) can compensate aberrations in two views simultaneously, without any switching between then.
