@@ -7,7 +7,7 @@ The design allows simultaneous imaging from two directions (views) using a singl
 Due to the left-right symmetry of the optical train, images from both left and right objective are projected on the camera sensor *simultaneously* without any mechanical switching.
 
 ## Overlapping pupil space
-The optical design puts the pupil planes of the two objectives in the same space, where an adaptive optics element (deformable mirror) can compensate aberrations in two views simultaneously, without any switching between then.
+The optical design puts the pupil planes of the two objectives in the same space, where an adaptive optics element (deformable mirror) can compensate aberrations in two views simultaneously, without any switching between them.
 
 ## Excitation path
 Laser excitation beam enters the joined optical path via polychroic mirror *M-poly* (Fig. 1c). The light sheet is genarated by scanning the galvo mirror *M-scan*. The same galvo switches the illumination between left and right arm by adding constant bias to the scanning command. This is shown in Fig.2 below.
