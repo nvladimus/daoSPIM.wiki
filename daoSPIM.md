@@ -10,8 +10,9 @@ Due to the left-right symmetry of the optical train, images from both left and r
 The optical design puts the pupil planes of the two objectives in the same space, where an adaptive optics element (deformable mirror) can compensate aberrations in two views simultaneously, without any switching between them.
 
 ## Excitation path
-Laser excitation beam enters the joined optical path via polychroic mirror *M-poly* (Fig. 1c). The light sheet is genarated by scanning the galvo mirror *M-scan*. The same galvo switches the illumination between left and right arm by adding constant bias to the scanning command. This is shown in Fig.2 below.
-![Fig.2: Laser scanning and excitation switching](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/excitation-switching.gif)
+Laser excitation beam enters the joined optical path via polychroic mirror *M-poly* (Fig. 1c). The light sheet is genarated by scanning the galvo mirror *M-scan*. The same galvo switches the illumination between left and right arm by adding constant bias to the scanning command. This is shown in animations below.
+![Fig: Laser scanning and excitation switching 3D](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/excitation_switching3d_w600.gif)
+![Fig: Laser scanning and excitation switching 2D](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/excitation-switching.gif)
 
 ## Deformable mirror optimization
 DM is optimized via stochastic parallel gradient descent (SPGD) algorithm using a PSF quality metric in both views simultaneously. The following example shows how fluorescent bead images (PSFs) in the two views change over iterations. 
