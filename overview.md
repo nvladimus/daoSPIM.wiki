@@ -14,6 +14,9 @@ Laser excitation beam enters the joined optical path via polychroic mirror *M-po
 ![Fig: Laser scanning and excitation switching 3D](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/excitation_switching3d_w600.gif)
 ![Fig: Laser scanning and excitation switching 2D](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/excitation-switching.gif)
 
+![Fig: Optomechanical design](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/optomechanical.png). 
+_The optomechanical implementation. (a) The water-filled chamber with two objectives in open-top configuration. The microfluidic device is fixed inside the sample holder. (b) The sample holder is attached to motorized horizontal stage and manual vertical stage. (c) The folding mirror assembly. (d) The M-prism is mounted on the XYθ mini-stage. (e) The DM is fixed on a kinematic prism mount. (f) The laser scanning assembly, with yellow arrows showing laser propagation direction. (g) The system overview, with laser coming from the laser scanning assembly (yellow arrow)._
+
 ## Deformable mirror optimization
 DM is optimized via stochastic parallel gradient descent (SPGD) algorithm using a PSF quality metric in both views simultaneously. The following example shows how fluorescent bead images (PSFs) in the two views change over iterations. 
 
