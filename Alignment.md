@@ -5,3 +5,5 @@ In order to correct aberrations in both views simultaneously and equally, pupils
 3. Block left arm with beam block (e.g. black paper), and illuminate the right arm with diffused light, placing the diffused into the sample chamber. Find the right objective pupil (dark round edge) in the camera image.
 4. Adjust tip/tilt of the folding mirror **M-fold2** until right objective pupil image is aligned with the DM aperture in camera image, **Fig. 1c**.
 5. Repeat steps 3-4 for the other arm.
+
+![Fig.1: Pupil aligment](https://github.com/nvladimus/daoSPIM/blob/master/wiki/images/Apertures-alignment.svg). 
