@@ -1,4 +1,4 @@
-## Alignment overview
+## Overview
 Due to removing duplicated parts in it's optical design, this microscope utilizes many optical elements for 4 purposes: imaging through left and right objective, and light sheet generation through those. Because of this, it requires careful alignment in the remaining degrees of freedom (DOF), so that aligning each modality does not misalign the other three. We approached the problem in the following framework:
 * First mechanical (crude positioning with laser pointer guides), then optical (fine adjustment based on camera image).
    * Laser-pointer jig that can be screwed into SM1 mount is handy for crude mechanical alignment.
