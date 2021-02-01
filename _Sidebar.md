@@ -4,4 +4,4 @@
     - [Excitation path](#excitation-path)
     - [Optomechanical implementation](#optomechanical-implementation)
     - [Parts list](#parts-and-costs)
-- [DM optimization](#deformable-mirror-optimization)
+- [[DM optimization|DM-shape-optimization]]
