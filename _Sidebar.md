@@ -6,4 +6,4 @@
     - [Parts list](#parts-and-costs)
 - [[DM optimization|DM-shape-optimization]]
 - [[System alignment|Alignment]]
-    -[[Pupil alignment|Alignment#pupil-alignment]]
+    - [[Pupil alignment|Alignment#pupil-alignment]]
